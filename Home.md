@@ -23,13 +23,14 @@ Types of Modifier
 
 
 ACCESS MODIFIER IN JAVA
-the there are 4 types of JAVA ACCESS MODIFIER
+ 
 
 ..private
 
 ..public
 
 ..protected
+
 
 PRIVATE ACCESS MODIFIER
 .
@@ -40,3 +41,8 @@ Public access Modifier
 
 
 A class, method, constructor, interface etc declared public can be accessed from any other class. Therefore fields, methods, blocks declared inside a public class can be accessed from any class belonging to the Java Universe. 
+
+
+
+
+
