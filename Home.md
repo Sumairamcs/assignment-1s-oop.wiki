@@ -2,7 +2,9 @@
 
 
 
- #local variable
+#local variable
+
+
 
 variable define inside methods ,constructor or blocks are called local variables. The variable will b declared and initialize with
 
