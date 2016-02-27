@@ -44,5 +44,8 @@ A class, method, constructor, interface etc declared public can be accessed from
 
 
 
+Class.
 
+
+ A class can have any number of methods to access the value of various kinds of methods. In the above example, barking(), hungry() and sleeping() are methods.
 
