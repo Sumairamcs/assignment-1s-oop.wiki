@@ -49,3 +49,8 @@ Class.
 
  A class can have any number of methods to access the value of various kinds of methods. In the above example, barking(), hungry() and sleeping() are methods.
 
+
+
+# getter and setter
+
+the public setX() and getX() methods are the access point of the instance variable of the class. Normally, these are referred as getter and setter. Therefore any class that wants to access the variables should access them through these getter and setter.
