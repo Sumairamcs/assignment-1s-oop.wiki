@@ -13,17 +13,23 @@ Class variables: Class variables are variables declared with in a class, outside
 
 
 Types of Modifier
-Types of Modifier there are two types of modifier
+
+
+
 1 ACCESS Modifier
-2 Non Access Modifier------
+
+2 Non Access Modifier
+
+
+
 ACCESS MODIFIER IN JAVA
 the there are 4 types of JAVA ACCESS MODIFIER
 
-private
+..private
 
-public
+..public
 
-protected
+..protected
 
 PRIVATE ACCESS MODIFIER
 .
