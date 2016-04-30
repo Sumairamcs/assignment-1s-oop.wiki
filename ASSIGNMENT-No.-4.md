@@ -92,4 +92,93 @@ for(int i=top;i>0;i--)
 
  {
 
-   system.
+   system.out.println(stack[i]+" ");
+
+} 
+
+ }
+
+   }
+
+public static void main (string[]args)
+
+{
+
+  stack obj=new stack();
+
+   obj.push(4);
+
+   obj.push(2);
+
+    obj.pop();
+
+     obj.display();
+
+}
+
+  }
+
+																									
+
+# QEUEUE IN JAVA
+
+public class qeueue
+
+{
+
+  int [] q=new int[20];
+
+  int font;
+
+  int rear;
+
+  int e;
+
+public void enqueue(int e)
+
+{
+
+  if(front==-1)
+
+   front=0;
+
+if(rear==(20-1))
+
+system.out.println("overflow")
+
+ else
+
+ {
+
+   rear=rear+1;
+
+   rear=e;
+
+}
+
+  }
+
+  public int deqeueue()
+
+{
+
+  if(front==-1||front>rear)
+
+system.out.println("under flow");
+
+else
+
+{
+
+int e=front;
+
+ front=front+1;
+
+}
+
+}
+
+return e;
+
+}
+
